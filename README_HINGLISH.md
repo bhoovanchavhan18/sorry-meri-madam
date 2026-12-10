@@ -5,7 +5,7 @@ Madam ke liye banayi gayi ek chhoti si, landscape-first Hinglish kahani.
 ## Kaise kholein
 1. Project folder extract karein.
 2. `index.html` ko Chrome mein kholein.
-3. Phone portrait mein ho toh use sideways ghumayein.
+3. Phone portrait ya landscape mein kholein; dono orientation mein layout adjust ho jayega.
 4. Music aur sound pehli baar button dabane ke baad hi chalu honge.
 
 ## Apne dialogues aur nicknames
