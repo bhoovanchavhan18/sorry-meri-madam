@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f3bed0"/><stop offset="1" stop-color="#e4c9e4"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#e9c5ad"/><stop offset="1" stop-color="#b17d79"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#wall)"/><rect y="680" width="1600" height="220" fill="url(#floor)"/>
+<rect x="150" y="90" width="400" height="360" rx="30" fill="#fff6e8" stroke="#bb8096" stroke-width="18"/><rect x="180" y="120" width="340" height="300" rx="16" fill="#8cced5"/><path d="M180 330Q340 240 520 335V420H180Z" fill="#9bc89d"/><circle cx="430" cy="200" r="48" fill="#ffe9a9"/>
+<path d="M0 680H1600" stroke="#fff2e8" stroke-width="14"/>
+<!-- bed -->
+<g transform="translate(640 460)"><rect x="0" y="140" width="710" height="160" rx="28" fill="#e8a8bd" stroke="#8c6077" stroke-width="16"/><rect x="35" y="0" width="640" height="220" rx="35" fill="#fff1e9" stroke="#8c6077" stroke-width="16"/><path d="M60 160Q300 90 650 160V230H60Z" fill="#d2b8df"/><rect x="90" y="25" width="220" height="100" rx="24" fill="#fffaf3"/><rect x="350" y="25" width="230" height="100" rx="24" fill="#fffaf3"/></g>
+<!-- first aid table -->
+<g transform="translate(1200 530)"><rect width="260" height="35" rx="12" fill="#bd826b" stroke="#805443" stroke-width="10"/><path d="M30 35V200 M230 35V200" stroke="#805443" stroke-width="20"/><rect x="75" y="-70" width="110" height="70" rx="15" fill="#fff" stroke="#d66f87" stroke-width="10"/><path d="M130 -55V-15 M110 -35H150" stroke="#d66f87" stroke-width="12"/></g>
+<g fill="#fff0e9" opacity=".6"><circle cx="960" cy="180" r="20"/><circle cx="1020" cy="220" r="12"/><circle cx="1130" cy="150" r="18"/></g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3b397d"/><stop offset=".48" stop-color="#f29bb9"/><stop offset="1" stop-color="#ffd2a8"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d7a77d"/><stop offset="1" stop-color="#93664f"/></linearGradient>
+ <linearGradient id="trunk" x2="1" y2="0"><stop stop-color="#6f3e32"/><stop offset=".45" stop-color="#b8794c"/><stop offset="1" stop-color="#5d342e"/></linearGradient>
+ <linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#5fbc70"/><stop offset="1" stop-color="#176343"/></linearGradient>
+ <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#a8d568"/><stop offset="1" stop-color="#4a9a62"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1260" cy="185" r="160" fill="#ffe9ad" opacity=".45" filter="url(#glow)"/>
+<circle cx="1260" cy="185" r="58" fill="#ffe9bf" opacity=".9"/>
+<!-- distant hills -->
+<path d="M0 520 Q190 360 380 500 T770 475 T1180 480 T1600 430 V900 H0Z" fill="#547c72"/>
+<path d="M0 600 Q220 455 450 560 T900 540 T1320 530 T1600 560 V900 H0Z" fill="#426a59"/>
+<!-- garden fence -->
+<g opacity=".8" stroke="#8e5b49" stroke-width="14"><path d="M0 610H1600"/><path d="M100 560V700 M180 560V700 M260 560V700 M340 560V700 M420 560V700 M1200 560V700 M1280 560V700 M1360 560V700 M1440 560V700 M1520 560V700"/></g>
+<!-- tree -->
+<path d="M315 890 C375 670 360 490 330 310 C420 430 470 520 445 890Z" fill="url(#trunk)" stroke="#633b30" stroke-width="9"/>
+<path d="M380 500 Q280 375 170 325 Q310 335 390 430 Q480 280 600 250 Q495 365 430 520" fill="none" stroke="#8b563b" stroke-width="35" stroke-linecap="round"/>
+<g fill="url(#leaf)" stroke="#22674b" stroke-width="5">
+ <circle cx="180" cy="250" r="145"/><circle cx="345" cy="175" r="175"/><circle cx="535" cy="250" r="150"/>
+ <circle cx="100" cy="410" r="110"/><circle cx="520" cy="405" r="118"/><circle cx="330" cy="55" r="120"/>
+</g>
+<g fill="#83cf70" opacity=".8"><circle cx="180" cy="210" r="24"/><circle cx="290" cy="110" r="19"/><circle cx="430" cy="230" r="22"/><circle cx="535" cy="300" r="18"/><circle cx="115" cy="385" r="20"/></g>
+<!-- fairy lights -->
+<path d="M0 110 Q400 240 800 95 T1600 125" fill="none" stroke="#4e3761" stroke-width="5"/>
+<g fill="#ffe79a" stroke="#fff4cb" stroke-width="2">
+ <circle cx="110" cy="150" r="9"/><circle cx="240" cy="183" r="8"/><circle cx="390" cy="186" r="8"/><circle cx="560" cy="160" r="8"/><circle cx="740" cy="112" r="9"/><circle cx="930" cy="96" r="8"/><circle cx="1110" cy="100" r="8"/><circle cx="1300" cy="111" r="9"/><circle cx="1480" cy="129" r="8"/>
+</g>
+<!-- grass and path -->
+<path d="M0 665 Q250 610 500 690 T1000 670 T1600 635 V900 H0Z" fill="url(#grass)"/>
+<path d="M550 900 Q680 700 800 650 Q940 725 1080 900Z" fill="url(#floor)" stroke="#875b4a" stroke-width="8"/>
+<g stroke="#f2c59d" stroke-width="5" opacity=".65"><path d="M675 805L930 805 M620 865L1010 865 M745 730L865 730"/></g>
+<!-- flowers -->
+<g>
+ <g transform="translate(90 700)"><circle r="12" fill="#ffd34e"/><g fill="#f48eb5"><ellipse cy="-18" rx="12" ry="20"/><ellipse cy="18" rx="12" ry="20"/><ellipse cx="-18" rx="20" ry="12"/><ellipse cx="18" rx="20" ry="12"/></g><circle r="9" fill="#ffdc6d"/></g>
+ <g transform="translate(1450 745)"><circle r="12" fill="#ffd34e"/><g fill="#f7a4bd"><ellipse cy="-20" rx="13" ry="22"/><ellipse cy="20" rx="13" ry="22"/><ellipse cx="-20" rx="22" ry="13"/><ellipse cx="20" rx="22" ry="13"/></g><circle r="9" fill="#ffdc6d"/></g>
+ <g transform="translate(1280 650) scale(.8)"><circle r="12" fill="#ffd34e"/><g fill="#fff0ec"><ellipse cy="-20" rx="13" ry="22"/><ellipse cy="20" rx="13" ry="22"/><ellipse cx="-20" rx="22" ry="13"/><ellipse cx="20" rx="22" ry="13"/></g></g>
+</g>
+<!-- lantern -->
+<g transform="translate(1410 270)"><path d="M0 -130V-40" stroke="#52384a" stroke-width="9"/><path d="M-40 -40H40L28 70H-28Z" fill="#e6a04b" stroke="#764b3a" stroke-width="8"/><path d="M-35 -40Q0 -75 35 -40" fill="#f7c96b" stroke="#764b3a" stroke-width="7"/><path d="M-18 65H18" stroke="#764b3a" stroke-width="8"/><circle cy="10" r="22" fill="#fff3b0" opacity=".9" filter="url(#glow)"/></g>
+</svg>

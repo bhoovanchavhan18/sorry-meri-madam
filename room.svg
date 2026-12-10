@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#83639b"/><stop offset="1" stop-color="#d18eaa"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#dcae87"/><stop offset="1" stop-color="#8b5e53"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#e8b77e"/><stop offset="1" stop-color="#985b3d"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#wall)"/>
+<path d="M0 650H1600V900H0Z" fill="url(#floor)"/>
+<path d="M0 650H1600" stroke="#f6d8c5" stroke-width="16"/>
+<!-- window -->
+<rect x="120" y="80" width="430" height="400" rx="28" fill="#fff0d7" stroke="#86566b" stroke-width="20"/>
+<rect x="150" y="110" width="370" height="340" rx="16" fill="#9dd9dd"/>
+<path d="M150 340 Q280 210 400 340 T520 320V450H150Z" fill="#78ba88"/>
+<path d="M320 110V450 M150 285H520" stroke="#fff1d9" stroke-width="18"/>
+<circle cx="420" cy="190" r="44" fill="#ffe6a5"/>
+<!-- rug -->
+<ellipse cx="840" cy="760" rx="470" ry="110" fill="#a55f88" opacity=".7"/><ellipse cx="840" cy="760" rx="410" ry="78" fill="#dc9ab0" stroke="#f6c5cc" stroke-width="8"/>
+<!-- chair -->
+<g transform="translate(760 350)"><rect x="20" y="0" width="240" height="245" rx="28" fill="url(#wood)" stroke="#744733" stroke-width="14"/><rect x="40" y="24" width="200" height="190" rx="18" fill="#d89064"/><rect x="0" y="210" width="280" height="75" rx="20" fill="url(#wood)" stroke="#744733" stroke-width="14"/><path d="M35 275L12 480 M245 275L270 480" stroke="#744733" stroke-width="24" stroke-linecap="round"/><path d="M30 310H250" stroke="#e6b17e" stroke-width="14"/></g>
+<!-- side table -->
+<g transform="translate(1250 570)"><rect width="230" height="26" rx="10" fill="#e9b77c" stroke="#714936" stroke-width="10"/><path d="M30 26V180 M200 26V180" stroke="#714936" stroke-width="18"/><path d="M50 -30Q105 -120 175 -30" fill="#8fc58e" stroke="#54835f" stroke-width="10"/><circle cx="110" cy="-58" r="42" fill="#f5b8c7"/></g>
+<!-- garland -->
+<path d="M0 55Q400 180 800 45T1600 60" fill="none" stroke="#5c405f" stroke-width="8"/>
+<g fill="#ffe99d"><circle cx="180" cy="105" r="9"/><circle cx="360" cy="130" r="9"/><circle cx="570" cy="105" r="9"/><circle cx="780" cy="58" r="9"/><circle cx="990" cy="40" r="9"/><circle cx="1210" cy="52" r="9"/><circle cx="1420" cy="60" r="9"/></g>
+</svg>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#381b59">
+  <title>Sorry Meri Madam ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="rotateGate" class="rotate-gate">
+    <div class="rotate-phone"><span>▯</span><i>↻</i></div>
+    <h1>Madam, phone ghumao na! 💗</h1>
+    <p>Is chhoti si duniya ka maza landscape mode mein hi aayega.</p>
+    <div class="rotate-hint">Phone ko sideways kar do ↔</div>
+  </div>
+
+  <div class="app">
+    <header class="hud">
+      <div class="brand"><span class="brand-heart">♥</span><span>Sorry Meri Madammm jii....</span><small>hamari apni chhoti si duniya</small></div>
+      <div class="love-meter"><span>Madam ka mood</span><div class="meter"><i id="moodFill"></i></div><b id="moodFace">🥺</b></div>
+      <div class="hud-actions">
+        <button class="hud-btn" id="soundBtn" title="Sound on/off">🔊</button>
+        <button class="hud-btn" id="musicBtn" title="Music on/off">🎵</button>
+        <button class="hud-btn" id="settingsBtn" title="Apna song / voice note">⚙</button>
+        <button class="hud-btn" id="homeBtn" title="Home">⌂</button>
+      </div>
+    </header>
+
+    <main class="game">
+      <!-- INTRO -->
+      <section class="screen active" id="introScreen">
+        <img class="bg" src="assets/garden.svg" alt="">
+        <div class="fairy-string"></div>
+        <div class="firefly f1">✦</div><div class="firefly f2">✧</div><div class="firefly f3">✦</div>
+        <div class="intro-characters">
+          <div class="character intro-boy" id="introBoy">
+            <img src="assets/boy.png" alt="Tumhara cartoon avatar">
+            <span class="bow-sticker">🙏</span>
+            <span class="char-tag">Mr. Karela</span>
+          </div>
+          <div class="character intro-girl">
+            <img src="assets/madam.png" alt="Madam ka cartoon avatar">
+            <span class="char-tag">Madam jiii 👑</span>
+          </div>
+        </div>
+        <div class="intro-board wood-board">
+          <div class="board-kicker">ek chhoti si Baat...</div>
+          <h1>Sorry Meri <em>Madammm</em> <span>♥</span></h1>
+          <p id="welcomeLine">Aapko hurt karne ke liye mujhe dil se maafi maangni hai.</p>
+          <button class="game-btn pink big" id="startBtn">💌 Meri baat sunogi? <b>➜</b></button>
+          <button class="game-btn purple" id="surpriseBtn">🎁 Ek chhota surprise</button>
+        </div>
+        <div class="teddy">🧸<span>♥</span></div>
+        <div class="corner-note">Best experience ke liye phone landscape mein rakhein</div>
+      </section>
+
+      <!-- APOLOGY -->
+      <section class="screen" id="apologyScreen">
+        <img class="bg" src="assets/garden.svg" alt="">
+        <div class="scene-title wood-board small-board"><span>💌</span> Meri dil ki baat</div>
+        <div class="apology-stage">
+          <div class="character apology-boy bow-pose" id="apologyBoy">
+            <img src="assets/boy.png" alt="Tum maafi maangte hue">
+            <div class="bow-glow">🙏</div>
+          </div>
+          <div class="letter-card">
+            <div class="letter-pin">♥</div>
+            <div class="letter-heading">Meri Madam ke naam...</div>
+            <p id="apologyCopy">
+              Meri Madam, kal raat maine aapko hurt kiya aur mujhe iska sach mein bahut afsos hai. Main apni galti samajhkar apne actions se sudharne ki koshish karunga. Dil se sorry. ❤️
+            </p>
+            <div class="letter-sign">— Aapka Mr. Karela 💗</div>
+            <button class="game-btn pink" id="toChoiceBtn">Aage badhein <b>➜</b></button>
+          </div>
+          <div class="madam-small character"><img src="assets/madam.png" alt="Madam"></div>
+        </div>
+      </section>
+
+      <!-- CHOICE -->
+      <section class="screen" id="choiceScreen">
+        <img class="bg" src="assets/garden.svg" alt="">
+        <div class="scene-title wood-board"><span>👑</span> Ab faisla Madam ka!</div>
+        <p class="scene-subtitle">Aapke Mr. karele ko aaj kahan bithaya jaaye? 😅</p>
+        <div class="choice-cards">
+          <button class="choice-card" data-place="chair">
+            <div class="choice-art chair-illustration"><span class="chair-icon">🪑</span><span class="spark s1">✦</span><span class="spark s2">♥</span></div>
+            <strong>Kursi par baithayenge</strong><small>Room ki aaraamdayak kursi par</small><em>Ye wala choose karo ➜</em>
+          </button>
+          <button class="choice-card" data-place="tree">
+            <div class="choice-art tree-illustration"><span class="tree-icon">🌳</span><span class="spark s1">✦</span><span class="spark s2">🌸</span></div>
+            <strong>Bagiche mein bithayenge</strong><small>Ped ke neeche thodi si chhutti</small><em>Ye wala choose karo ➜</em>
+          </button>
+        </div>
+        <div class="choice-footer">Madam ka order, Mr. Karela hazir! 💗</div>
+      </section>
+
+      <!-- PLAYFUL MOMENT -->
+      <section class="screen" id="playScreen">
+        <img class="bg" id="playBg" src="assets/garden.svg" alt="">
+        <div class="scene-title wood-board zone-title">✨ Madam ki Shararat Corner ✨</div>
+        <div class="mood-chip">Madam ka mood <span id="playMood">😼</span></div>
+        <div class="play-layout">
+          <div class="play-cast">
+            <div class="character madam-play"><img src="assets/madam.png" alt="Madam"></div>
+            <div class="character boy-play" id="boyPlay">
+              <img src="assets/boy.png" alt="Mr. Karela">
+              <div class="ribbon-wrap"><i></i><b></b><span></span></div>
+              <div class="comic-stars" id="comicStars">✦ ✧ ✦</div>
+              <span class="bow-sticker">🙏</span>
+            </div>
+            <div class="speech-bubble" id="playBubble">Arey Madam... thoda pyaar se! Main sudhar jaunga, promise! 🥺</div>
+            <div class="tap-panel hidden" id="tapPanel">
+              <strong id="tapTitle">Madam ki chhoti si shararat!</strong>
+              <span id="tapCount">0 / 5</span>
+              <button class="game-btn pink" id="tapActionBtn">Pyaar se dabao 👆</button>
+            </div>
+          </div>
+          <div class="prop-side">
+            <div class="wood-sign">Madam ki masti wali tokri 🧺</div>
+            <div class="prop-table" id="propTable">
+              <button class="prop-btn" data-prop="ball"><span>⚽</span><b> Ball</b></button>
+              <button class="prop-btn" data-prop="pillow"><span>🛏️</span><b>Pillow</b></button>
+              <button class="prop-btn" data-prop="foam"><span>🔨</span><b>Foam Mallet</b></button>
+              <button class="prop-btn" data-prop="noodle"><span>🟡</span><b>Foam Bat</b></button>
+              <button class="prop-btn" data-prop="feather"><span>🪶</span><b>Feather</b></button>
+              <button class="prop-btn" data-prop="water"><span>💦</span><b>Water Balloon</b></button>
+              <button class="prop-btn" data-prop="duck"><span>🦆</span><b>Squeaky Duck</b></button>
+              <button class="prop-btn" data-prop="drum"><span>🥁</span><b>Dhol</b></button>
+            </div>
+            <div class="prop-hint">ab meri maalkinnn ki marzii... 👆</div>
+          </div>
+        </div>
+        <div class="play-bottom">
+          <div class="dialogue-box" id="playDialogue">Toh Madam ji,ab kyaa aadeesh hai? 😅</div>
+          <div class="play-actions hidden" id="playActions">
+            <button class="game-btn red" id="againBtn">Aur thodi masti? 😈</button>
+            <button class="game-btn green" id="forgiveBtn">Bas, ab maaf kiya 💚</button>
+          </div>
+        </div>
+        <div class="flying-item" id="flyingItem"></div>
+      </section>
+
+      <!-- CARE -->
+      <section class="screen" id="careScreen">
+        <img class="bg" src="assets/healing.svg" alt="">
+        <div class="scene-title wood-board"><span>🩹</span> Ab thoda pyar kardo...</div>
+        <div class="care-layout">
+          <div class="character care-boy" id="careBoy"><img src="assets/boy.png" alt="Tumhara avatar"><span class="bandage-mark">✚</span><span class="bow-sticker">🙏</span></div>
+          <div class="care-card">
+            <h2>Madam, ab thoda pyaar bhi 😙</h2>
+            <p>Thodi si masti ho gayi; ab aap jo chahein woh pyaar se choose karein.</p>
+            <div class="care-options">
+              <button class="care-option" data-care="bandage"><span>🩹</span><b>Bandage lagao</b></button>
+              <button class="care-option" data-care="medicine"><span>🧴</span><b>Cute cream lagao</b></button>
+              <button class="care-option" data-care="kiss"><span>💋</span><b>Forehead kiss</b></button>
+              <button class="care-option" data-care="hug"><span>🤗</span><b>Ek warm hug</b></button>
+              <button class="care-option" data-care="head"><span>🫳</span><b>Head pat</b></button>
+              <button class="care-option" data-care="chai"><span>☕</span><b>Chai pila do</b></button>
+            </div>
+            <div class="care-response" id="careResponse">Aapki care se Mr. Karela ka mood better ho raha hai 💗</div>
+            <button class="game-btn pink" id="finalBtn">Aakhri surprise dekhein ➜</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL -->
+      <section class="screen" id="finalScreen">
+        <img class="bg" src="assets/garden.svg" alt="">
+        <div class="final-glow"></div>
+        <div class="final-scene">
+          <div class="character final-boy" id="final-boy"><img src="assets/boy.png" alt="Tum"><span class="bow-sticker">🙏</span></div>
+          <div class="final-note wood-board">
+            <div class="big-heart">♥</div>
+            <h1>Thank You Meri Madammmmm</h1>
+            <p id="finalCopy"></p>
+            <div class="signature">Aapka Mr. Karela 💗</div>
+            <button class="game-btn pink" id="restartBtn">Phir se hamari duniya mein? ↻</button>
+          </div>
+          <div class="character final-girl"><img src="assets/madam.png" alt="Madam"></div>
+        </div>
+        <div class="final-petals" id="finalPetals"></div>
+      </section>
+
+      <!-- SURPRISE POPUP -->
+      <div class="modal hidden" id="surpriseModal">
+        <div class="modal-card">
+          <button class="modal-close" id="closeSurprise">×</button>
+          <div class="gift-emoji">🎁</div>
+          <h2>Madam ke liye ek surprise!</h2>
+          <p id="surpriseCopy"></p>
+          <button class="game-btn pink" id="surpriseOkay">Awww, aage chalo 💗</button>
+        </div>
+      </div>
+
+      <!-- AUDIO UPLOAD -->
+      <div class="modal hidden" id="settingsModal">
+        <div class="modal-card settings-card">
+          <button class="modal-close" id="closeSettings">×</button>
+          <div class="gift-emoji">🎵</div>
+          <h2>Apna song ya voice note</h2>
+          <p>Yahan apni recording ya Madam ka favourite song select kar sakte ho.</p>
+          <label class="upload-label">🎧 Audio choose karo<input type="file" id="audioUpload" accept="audio/*"></label>
+          <audio id="personalAudio" controls class="personal-audio hidden"></audio>
+          <button class="game-btn purple" id="stopAudio">Audio band karo</button>
+        </div>
+      </div>
+      <div class="screen-flash" id="screenFlash"></div>
+    </main>
+
+    <footer class="footer"><span>♥ sirf hamari chhoti si duniya ♥</span><span id="pageCount">01 / 06</span></footer>
+  </div>
+
+  <!--
+    ===========================================
+    MADAM, YAHAN APNE DIALOGUES EDIT KARNA ❤️
+    Saare dialogues isi object mein hain.
+    Roman Hinglish mein apne words likh sakte ho.
+    ===========================================
+  -->
+  <script>
+    window.MADAM_GAME_TEXT = {
+      madamName: "Madam",
+      boyName: "Mr. Karela",
+      welcome: [
+        "Aaj humein aapse dil se maafi maangni hai... kal humne aapko hurt kiya.",
+        "Madam ji, ek chhoti si duniya banayi hai sirf aapke liye. 🌸",
+        "Aaj bhi saare decisions aapke... aur Mr. Karela aapke hawale! 😅"
+      ],
+      apology: "Meri Madam, kal raat maine aapko hurt kiya aur mujhe iska sach mein bahut afsos hai 🥺. Main apni galti ko chhota nahi samjhunga. Aapko jitna bura laga, main us baat ko samajhne aur apne actions se sudharne ki koshish karunga. Aap har baar itne pyaar se mujhe samajhti ho; please mujhe maaf kar dena. Dil se sorry. ❤️",
+      playfulIntro: [
+        "Ohhoo Madam... ab meri cute si shararat wali baari! 😅",
+        "Arey Babuuu... thoda dheere, main sach mein sudhar jaunga! 😭",
+        "Madam ji, aaj toh mujhe aapki pyaari si daant milegi! 😅"
+      ],
+      objectLines: {
+        ball: ["Areee! Ball itni zor se nahi... thoda pyaar se! 😭","Oho! Ball toh seedha mere paas aa gayi! 😂","Madam ji, ball ko bhi sorry bolna padega!"],
+        pillow: ["POOF! Ye toh bilkul naram tha!","Madam ji, pillow ko beech mein mat lao!","Pillow se kya bigaada tha maine... 😅"],
+        foam: ["Boing! Foam mallet ne toh mujhe cartoon bana diya!","Aiyo! Itna cute bonk bhi allowed hai? 😭","Madam, main ab officially seedha ho gaya!"],
+        noodle: ["Foam bat se meri hawa nikal gayi! 😂","Arey, ye toh noodle jaisa naram nikla...","Madam ji, score kitna hua? Main count bhool gaya!"],
+        feather: ["Achoo! Ye shararat hai ya gudgudi? 🤧","Madam, feather ko side mein rakho warna chheenkta rahunga!","Haye re, gudgudi se haar gaya!"],
+        water: ["Splaaash! Ab main garden ka fountain hoon! 💦","Madam, thanda paani aur thandi daant... dono mil gaye!","Oho, surprise shower! 😂"],
+        duck: ["Quack! Duck bhi aapki team mein hai?","Is duck ki awaaz meri apology se loud hai!","Quack quack... main guilty hoon! 😭"],
+        drum: ["Dhinchak! Blue dhol ne meri entry music baja di! 🥁","Madam, ye shararat kam aur baraat zyada lag rahi hai!","Dhol bajao, Mr. Karela sudharne wala hai!"]
+      },
+      tapLines: [
+        "Aah! Bas bas Madam, ab toh main samajh gaya! 🤧",
+        "Ek aur tap? Meri toh cartoon wali aankhein ghoom gayi! 😵",
+        "Madam ji, main sudharne ki practice kar raha hoon! 😂"
+      ],
+      care: {
+        bandage: "Bandage lag gaya! Ab thoda hero jaisa feel ho raha hai. 🩹",
+        medicine: "Cute cream applied! Mr. Karela ka face phir se fresh! ✨",
+        kiss: "Forehead pe ek pyaara sa kiss... dil ko sukoon mil gaya. 💗",
+        hug: "Warm hug received! Ab thoda sa hope feel ho raha hai. 🤗",
+        head: "Head pat! Theek hai Madam, lecture bhi sun lunga. 🥺",
+        chai: "Chai mil gayi! Ab baith kar aaram se baat karte hain. ☕"
+      },
+      surprise: "Madam, aap mere liye bahut important ho. Main aapko khona nahi chahta. Ye sirf sorry ke words nahi, dil se kahi hui baat hai. 💗",
+      final: `Meri galti se aapko jo dukh hua, uske liye main dil se sorry hoon. Main aapse turant maaf karne ko nahi kahunga; bas apne actions se behtar banne ki koshish karunga. Aapki feelings mere liye bahut important hain.
+
+Thank you meri chhoti si duniya, meri Miss Galaxy aur meri Rasmalai. Ye chhoti si duniya maine poori koshish aur bahut saare pyaar se banayi hai. I love you so much. ❤️`,
+      signature: "Aapka Mr. Karela"
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
